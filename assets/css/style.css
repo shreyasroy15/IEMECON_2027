@@ -1771,16 +1771,21 @@ footer {
     }
 
     .mapcon-hero-container {
-        flex-direction: column;
-        padding: 40px 20px 48px;
+        flex-direction: column !important;
+        min-height: auto !important;
+        height: auto !important;
+        padding: 28px 16px 36px !important;
         text-align: center;
-        gap: 24px;
+        gap: 18px !important;
     }
 
     .mapcon-hero-left {
+        flex: 0 0 auto !important;
+        width: 100% !important;
         align-items: center;
         text-align: center;
         max-width: 100%;
+        gap: 10px;
     }
 
     .mapcon-hero-dates {
@@ -1801,13 +1806,21 @@ footer {
     }
 
     .mapcon-hero-right {
-        width: 100%;
+        flex: 0 0 auto !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
         justify-content: center;
+        margin-top: 8px;
     }
 
     .hero-art-img {
-        max-height: 280px;
+        max-height: 220px !important;
+        width: auto !important;
+        max-width: 88% !important;
+        margin: 0 auto;
         object-position: center;
+        display: block;
     }
 
     .mapcon-hero-style .hero-arrow {
@@ -4322,12 +4335,12 @@ footer {
         overflow: hidden !important;
     }
 
-    .hero-slides {
+    section.hero-slider:not(.mapcon-hero-style) .hero-slides {
         height: 100% !important;
         width: 100% !important;
     }
 
-    .hero-slide {
+    section.hero-slider:not(.mapcon-hero-style) .hero-slide {
         padding: 75px 14px 45px !important;
         display: flex !important;
         flex-direction: column !important;
@@ -5493,15 +5506,25 @@ img, video, canvas, svg {
         margin-top: 66px !important;
     }
     .mapcon-hero-container {
-        padding: 30px 18px 36px !important;
-        gap: 20px !important;
+        padding: 28px 16px 32px !important;
+        gap: 18px !important;
+    }
+    .mapcon-hero-right {
+        flex: 0 0 auto !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 6px 0 0 0 !important;
     }
     .mapcon-hero-logo {
         max-width: min(320px, 90vw) !important;
         max-height: 80px !important;
     }
     .hero-art-img {
-        max-height: 250px !important;
+        max-height: 210px !important;
+        width: auto !important;
+        max-width: 90% !important;
+        margin: 0 auto !important;
     }
     .hero-countdown {
         max-width: 380px !important;
@@ -5603,8 +5626,15 @@ img, video, canvas, svg {
         margin-top: 60px !important;
     }
     .mapcon-hero-container {
-        padding: 24px 12px 32px !important;
-        gap: 16px !important;
+        padding: 22px 12px 28px !important;
+        gap: 14px !important;
+    }
+    .mapcon-hero-right {
+        flex: 0 0 auto !important;
+        width: 100% !important;
+        height: auto !important;
+        min-height: auto !important;
+        margin: 4px 0 0 0 !important;
     }
     .mapcon-hero-tag {
         font-size: 0.95rem !important;
