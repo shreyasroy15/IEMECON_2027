@@ -293,6 +293,122 @@
             .acc-card { padding: 30px; }
             .notes-box { padding: 35px 25px; }
         }
+
+        .hotels-section {
+            margin-top: 70px;
+        }
+
+        .hotels-subtitle {
+            text-align: center;
+            color: #64748b;
+            max-width: 720px;
+            margin: 14px auto 34px;
+            line-height: 1.7;
+            font-size: 1.02rem;
+        }
+
+        .hotel-rec-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+            gap: 24px;
+        }
+
+        .hotel-rec-card {
+            background: var(--white);
+            border-radius: 20px;
+            padding: 28px;
+            border: 1px solid rgba(15, 23, 42, 0.08);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.04);
+            display: flex;
+            flex-direction: column;
+            transition: var(--transition);
+        }
+
+        .hotel-rec-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 16px 40px rgba(0, 0, 0, 0.09);
+            border-color: rgba(0, 87, 184, 0.28);
+        }
+
+        .hotel-badge-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 14px;
+            flex-wrap: wrap;
+        }
+
+        .hotel-tag {
+            background: #eff6ff;
+            color: #1d4ed8;
+            font-size: 0.78rem;
+            font-weight: 700;
+            padding: 5px 12px;
+            border-radius: 50px;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+        }
+
+        .hotel-distance {
+            font-size: 0.84rem;
+            font-weight: 600;
+            color: #0f766e;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .hotel-rec-card h3 {
+            font-family: 'Outfit', sans-serif;
+            font-size: 1.28rem;
+            color: var(--primary);
+            margin: 0 0 8px 0;
+        }
+
+        .hotel-location {
+            font-size: 0.9rem;
+            color: #64748b;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: flex-start;
+            gap: 7px;
+            line-height: 1.45;
+        }
+
+        .hotel-location i {
+            color: var(--secondary);
+            margin-top: 3px;
+        }
+
+        .hotel-desc {
+            font-size: 0.94rem;
+            color: #475569;
+            line-height: 1.6;
+            margin-bottom: 20px;
+            flex-grow: 1;
+        }
+
+        .btn-hotel-book {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            width: 100%;
+            padding: 12px 18px;
+            border-radius: 12px;
+            background: #006ce4;
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 0.92rem;
+            text-decoration: none;
+            transition: var(--transition);
+        }
+
+        .btn-hotel-book:hover {
+            background: #0057b8;
+            transform: translateY(-2px);
+        }
     </style>
 
     <header class="hero" style="height: 50vh; min-height: 400px; background: linear-gradient(rgba(10, 25, 47, 0.8), rgba(10, 25, 47, 0.8)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover no-repeat;">
@@ -333,6 +449,112 @@
                 <p style="margin-top: 20px; font-style: italic; color: var(--secondary); font-weight: 600;">Note: Hostel rooms are limited — book early to avoid disappointment.</p>
             </div>
         </div>
+
+        <section class="hotels-section">
+            <div class="section-title">
+                <h2>Hotel Recommendations Near UEM Jaipur</h2>
+                <div class="underline"></div>
+                <p class="hotels-subtitle">Browse nearby hotels along Chomu–Sikar Road and across Jaipur. Click any link below to open live room availability, pricing, and direct hotel booking.</p>
+            </div>
+
+            <div class="hotel-rec-grid">
+                <div class="hotel-rec-card">
+                    <div class="hotel-badge-row">
+                        <span class="hotel-tag">Heritage &bull; Closest</span>
+                        <span class="hotel-distance"><i class="fas fa-route"></i> ~6 km from UEM Jaipur</span>
+                    </div>
+                    <h3>Chomu Palace Hotel</h3>
+                    <div class="hotel-location">
+                        <i class="fas fa-location-dot"></i>
+                        <span>Naya Bajar, Chomu, Jaipur (10–15 min drive)</span>
+                    </div>
+                    <p class="hotel-desc">Historic heritage palace hotel located closest to the UEM Jaipur campus, offering royal suites, dining, and peaceful grounds.</p>
+                    <a href="https://www.booking.com/searchresults.html?ss=Chomu+Palace+Hotel+Jaipur" target="_blank" rel="noopener noreferrer" class="btn-hotel-book">
+                        See Availability on Booking.com <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+
+                <div class="hotel-rec-card">
+                    <div class="hotel-badge-row">
+                        <span class="hotel-tag">Resort &bull; Nearby</span>
+                        <span class="hotel-distance"><i class="fas fa-route"></i> ~7 km from UEM Jaipur</span>
+                    </div>
+                    <h3>Chomu Bagh Hotel &amp; Resorts</h3>
+                    <div class="hotel-location">
+                        <i class="fas fa-location-dot"></i>
+                        <span>Chomu–Sikar Road Area, Jaipur (15 min drive)</span>
+                    </div>
+                    <p class="hotel-desc">Comfortable resort stay near Chomu town featuring garden spaces, modern rooms, and easy connectivity to the university campus.</p>
+                    <a href="https://www.booking.com/searchresults.html?ss=Chomu+Bagh+Hotel+Resorts+Jaipur" target="_blank" rel="noopener noreferrer" class="btn-hotel-book">
+                        See Availability on Booking.com <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+
+                <div class="hotel-rec-card">
+                    <div class="hotel-badge-row">
+                        <span class="hotel-tag">Mid-Range &amp; Budget</span>
+                        <span class="hotel-distance"><i class="fas fa-route"></i> ~6–15 km from UEM Jaipur</span>
+                    </div>
+                    <h3>Chomu &amp; Sikar Road Hotels</h3>
+                    <div class="hotel-location">
+                        <i class="fas fa-location-dot"></i>
+                        <span>Chomu / NH-52 Sikar Road Corridor</span>
+                    </div>
+                    <p class="hotel-desc">Convenient commercial and budget stays along Chomu–Sikar Road (including Hotel MB Plaza, Hotel Le Grande, and local guesthouses).</p>
+                    <a href="https://www.booking.com/searchresults.html?ss=Sikar+Road+Jaipur" target="_blank" rel="noopener noreferrer" class="btn-hotel-book">
+                        See Availability on Booking.com <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+
+                <div class="hotel-rec-card">
+                    <div class="hotel-badge-row">
+                        <span class="hotel-tag">Luxury Resort</span>
+                        <span class="hotel-distance"><i class="fas fa-route"></i> ~25–30 km from UEM Jaipur</span>
+                    </div>
+                    <h3>Lohagarh Fort Resort</h3>
+                    <div class="hotel-location">
+                        <i class="fas fa-location-dot"></i>
+                        <span>Kukas / Off Sikar Road, Jaipur</span>
+                    </div>
+                    <p class="hotel-desc">Popular resort destination with cottages, pool villas, and serene surroundings accessible via the NH highway corridor.</p>
+                    <a href="https://www.booking.com/searchresults.html?ss=Lohagarh+Fort+Resort+Jaipur" target="_blank" rel="noopener noreferrer" class="btn-hotel-book">
+                        See Availability on Booking.com <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+
+                <div class="hotel-rec-card">
+                    <div class="hotel-badge-row">
+                        <span class="hotel-tag">City Hotels &bull; All Budgets</span>
+                        <span class="hotel-distance"><i class="fas fa-route"></i> ~35–38 km from UEM Jaipur</span>
+                    </div>
+                    <h3>Jaipur City &amp; M.I. Road Hotels</h3>
+                    <div class="hotel-location">
+                        <i class="fas fa-location-dot"></i>
+                        <span>Central Jaipur / Near Jaipur Junction</span>
+                    </div>
+                    <p class="hotel-desc">Explore 1,000+ Jaipur hotels, business stays, and hostels near Jaipur Junction with easy cab and highway access to UEM Jaipur.</p>
+                    <a href="https://www.booking.com/searchresults.html?ss=Jaipur" target="_blank" rel="noopener noreferrer" class="btn-hotel-book">
+                        See Availability on Booking.com <i class="fas fa-chevron-right"></i>
+                    </a>
+                </div>
+
+                <div class="hotel-rec-card">
+                    <div class="hotel-badge-row">
+                        <span class="hotel-tag">Map &amp; Compare</span>
+                        <span class="hotel-distance"><i class="fas fa-map-marked-alt"></i> Live Map View</span>
+                    </div>
+                    <h3>Compare All Hotels Near UEM Jaipur</h3>
+                    <div class="hotel-location">
+                        <i class="fas fa-location-dot"></i>
+                        <span>UEM Jaipur, Gurukul, Udaipuria Mod</span>
+                    </div>
+                    <p class="hotel-desc">View interactive map distances, guest reviews, and multi-site hotel pricing near the University of Engineering &amp; Management, Jaipur.</p>
+                    <a href="https://www.google.com/travel/hotels/Jaipur?q=hotels+near+University+of+Engineering+%26+Management+Jaipur" target="_blank" rel="noopener noreferrer" class="btn-hotel-book">
+                        Open in Google Hotels <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
 
         <div class="notes-box">
             <h2 style="font-size: 2rem; margin-bottom: 20px;">Important Notes</h2>
